@@ -41,3 +41,7 @@
 
 # Exiting from program
 - Confirmation dialog appear in correct color scheme and all choices are functioning
+
+# General
+- Program appear with correct name
+- Program appear with correct icon
