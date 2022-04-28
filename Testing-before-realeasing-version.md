@@ -1,5 +1,12 @@
 # App loading
 - make sure main screen is loading with correct color theme
+- main screen menu (under File) will include
+  - New (active)
+  - Open (active)
+  - Save (inactive)
+  - Save As (inactive)
+  - Close (inactive)
+  - Exit (active)
 - all buttons functioning correctly (on initial load and also after loaded project scenario)
   - New project 
   - Load project
