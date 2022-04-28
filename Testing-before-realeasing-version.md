@@ -38,3 +38,6 @@
 - website
 - support email
 - specify MIT licence
+
+# Exiting from program
+- Confirmation dialog appear in correct color scheme and all choices are functioning
